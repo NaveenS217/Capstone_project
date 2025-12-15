@@ -1,0 +1,603 @@
+/* =========================
+   GLOBAL LAYOUT
+   ========================= */
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+.content {
+  flex: 1;
+  padding: 20px 28px;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.header-left {
+  position: relative;
+}
+
+.global-search {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.global-search:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.15s ease;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: #ffffff;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.sidebar nav {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: #d1d5db;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* =========================
+   PAGE TITLES
+   ========================= */
+
+.page-title,
+.admin-dashboard h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* =========================
+   OVERVIEW DASHBOARD
+   ========================= */
+
+.overview-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.kpi-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.08);
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 20px;
+}
+
+.overview-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(15,23,42,0.14);
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* =========================
+   ADMIN DASHBOARD
+   ========================= */
+
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+/* =========================
+   KPI SECTION
+   ========================= */
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.kpi {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.08);
+}
+
+.kpi-label {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* =========================
+   CHART HEADER
+   ========================= */
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.chart-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* =========================
+   SELECT
+   ========================= */
+
+select {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+  background: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+/* =========================
+   CHART CONTAINER
+   ========================= */
+
+.chart-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 18px 10px;
+  box-shadow: 0 12px 26px rgba(15,23,42,0.12);
+  margin-bottom: 22px;
+}
+
+/* =========================
+   PAGINATION
+   ========================= */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.pagination button {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+.pagination button:disabled {
+  background: #cbd5f5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* =========================
+   LOADING
+   ========================= */
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+  color: #64748b;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .global-search {
+    width: 100%;
+  }
+
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  select {
+    width: 100%;
+  }
+}
+
+/* =========================
+   ACTIVE SEARCH (HEADER)
+   ========================= */
+
+.search-wrapper {
+  position: relative;
+}
+
+.global-search {
+  background: #ffffff;
+}
+
+.global-search:hover {
+  border-color: #2563eb;
+}
+
+/* =========================
+   SEARCH DROPDOWN
+   ========================= */
+
+.search-dropdown {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 26px rgba(15,23,42,0.15);
+  z-index: 200;
+  overflow: hidden;
+  animation: searchFadeIn 0.15s ease-in-out;
+}
+
+.search-item {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #0f172a;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.search-item:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+.search-item.disabled {
+  color: #9ca3af;
+  cursor: default;
+  background: #ffffff;
+}
+
+/* =========================
+   SEARCH ANIMATION
+   ========================= */
+
+@keyframes searchFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   NOTIFICATION POPUP
+   ========================= */
+
+.icon-wrapper {
+  position: relative;
+}
+
+.icon-wrapper:active {
+  transform: scale(0.96);
+}
+
+/* Notification popup */
+.icon-wrapper .dropdown {
+  position: absolute;
+  right: 0;
+  top: 38px;
+  width: 260px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+  z-index: 300;
+  overflow: hidden;
+  animation: popupFade 0.18s ease-out;
+}
+
+/* Notification header */
+.dropdown-title {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+/* Notification items */
+.dropdown-item {
+  padding: 12px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+/* Notification badge */
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 6px;
+  border-radius: 999px;
+}
+
+/* =========================
+   PROFILE POPUP
+   ========================= */
+
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-wrapper:active {
+  transform: scale(0.96);
+}
+
+.profile-wrapper .dropdown {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  width: 200px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+  z-index: 300;
+  overflow: hidden;
+  animation: popupFade 0.18s ease-out;
+}
+
+/* Profile dropdown items */
+.profile-wrapper .dropdown-item {
+  padding: 12px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.profile-wrapper .dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+/* Logout emphasis */
+.profile-wrapper .logout {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* =========================
+   REMOVE SETTINGS ICON
+   ========================= */
+
+/* If ⚙️ is second icon */
+.header-right span.icon:nth-child(2) {
+  display: none;
+}
+
+/* =========================
+   POPUP ANIMATION
+   ========================= */
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   HEADER (ACTIVATE)
+   ========================= */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* SEARCH */
+.header-left {
+  position: relative;
+}
+
+.global-search {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* ICONS */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon-wrapper,
+.profile-wrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  background: #ffffff;
+  min-width: 200px;
+  border-radius: 10px;
+  z-index: 2000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.dropdown-item {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f3f4f6;
+}
+
+.logout {
+  color: #dc2626;
+}
+
+
